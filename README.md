@@ -111,6 +111,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2161-partition-array-according-to-given-pivot](https://github.com/NaveenHarlapur/leetcode/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/NaveenHarlapur/leetcode/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [3884-first-matching-character-from-both-ends](https://github.com/NaveenHarlapur/leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/NaveenHarlapur/leetcode/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -249,6 +250,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3561-resulting-string-after-adjacent-removals](https://github.com/NaveenHarlapur/leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/NaveenHarlapur/leetcode/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/NaveenHarlapur/leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/NaveenHarlapur/leetcode/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
